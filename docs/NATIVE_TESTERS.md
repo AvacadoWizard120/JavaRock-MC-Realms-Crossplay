@@ -1,6 +1,6 @@
 # Native tester build
 
-[Download JavaRock 0.5.0-dev.20](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.20).
+[Download JavaRock 0.5.0-dev.21](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.21).
 
 This is a Fabric client mod for Minecraft Java Edition 26.3, connecting to Bedrock
 1.26.60 Realms and servers. It replaces the desktop bridge for this test version.
@@ -14,7 +14,7 @@ This is a Fabric client mod for Minecraft Java Edition 26.3, connecting to Bedro
 4. Open JavaRock from the title screen, sign in to Microsoft, select a Realm and join.
 
 The ZIP includes Fabric API 0.165.2+26.3 and ViaFabricPlus 5.1.3. If your
-dev.16 through dev.19 instance starts, update from the title screen. For an older
+dev.16 through dev.20 instance starts, update from the title screen. For an older
 build or an instance that fails to start, close Minecraft and replace the three JARs
 together from the ZIP. Your saved sign-in stays in `config/javarock`.
 
@@ -41,8 +41,9 @@ the local ZIP and try later.
 
 Accept the Realm's pack prompt to load its supported visuals and sounds. Custom
 block items can show their own models and textures in your hand and inventory.
-Custom placed blocks still need world-rendering support. The Realm runs recipes
-and scripts while JavaRock handles the client-side interactions.
+Placed blocks can use a different shape or texture in the world, including
+supported state-dependent rotations and materials. Client-side collision still
+uses a full block. The Realm runs recipes and scripts.
 
 ## Skins
 
