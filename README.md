@@ -1,9 +1,9 @@
 # JavaRock
 
-The [native tester build, 0.5.0-dev.21](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.21)
-is a Fabric mod for Minecraft Java 26.3 and Bedrock 1.26.60. Its Windows ZIP
-includes the required mods. Updates and encrypted support uploads need no access
-code. See [native installation and testing](docs/NATIVE_TESTERS.md).
+[JavaRock 0.5.0-dev.22](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.22)
+lets you join Bedrock 26.70 Realms from Minecraft Java 26.4. The Windows ZIP
+includes all three mods. [Install it in a Fabric 26.4 instance](docs/NATIVE_TESTERS.md).
+Minecraft 26.3 stays on dev.21.
 
 The desktop 0.4.6 release and its instructions remain below.
 
