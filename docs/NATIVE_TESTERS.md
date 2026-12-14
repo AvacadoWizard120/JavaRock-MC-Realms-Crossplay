@@ -1,6 +1,6 @@
 # Native tester build
 
-[Download JavaRock 0.5.0-dev.22](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.22).
+[Download JavaRock 0.5.0-dev.23](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.23).
 
 Join Bedrock 26.70 Realms and servers from Minecraft Java 26.4 on Windows.
 
@@ -17,7 +17,7 @@ If you already have those versions, you only need the JavaRock JAR.
 
 **Coming from Minecraft 26.3?** The updater keeps that instance on
 [dev.21](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.21).
-Use a separate 26.4 instance for dev.22.
+Use a separate 26.4 instance for dev.23.
 
 Open **JavaRock → Updates → Changelog** or choose **Changelog** in the pause menu.
 

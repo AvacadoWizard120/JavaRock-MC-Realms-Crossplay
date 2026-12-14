@@ -1,6 +1,6 @@
 # JavaRock
 
-[JavaRock 0.5.0-dev.22](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.22)
+[JavaRock 0.5.0-dev.23](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.23)
 lets you join Bedrock 26.70 Realms from Minecraft Java 26.4. The Windows ZIP
 includes all three mods. [Install it in a Fabric 26.4 instance](docs/NATIVE_TESTERS.md).
 Minecraft 26.3 stays on dev.21.
