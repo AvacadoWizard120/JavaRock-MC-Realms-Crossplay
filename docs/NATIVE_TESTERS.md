@@ -1,6 +1,6 @@
 # Native tester build
 
-[Download JavaRock 0.5.0-dev.23](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.23).
+[Download JavaRock 0.5.0-dev.24](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.24).
 
 Join Bedrock 26.70 Realms and servers from Minecraft Java 26.4 on Windows.
 
@@ -17,7 +17,7 @@ If you already have those versions, you only need the JavaRock JAR.
 
 **Coming from Minecraft 26.3?** The updater keeps that instance on
 [dev.21](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.21).
-Use a separate 26.4 instance for dev.23.
+Use a separate 26.4 instance for dev.24.
 
 Open **JavaRock → Updates → Changelog** or choose **Changelog** in the pause menu.
 
@@ -41,6 +41,8 @@ the ZIP and try again later.
 Accept the Realm's pack prompt to load its visuals and sounds. Supported custom
 blocks can use different textures on each face and a separate model in your hand.
 JavaRock uses the block's Bedrock hitboxes when you aim at it or walk around it.
+Blocks can change shape and color together. The converter also supports
+animated textures, hidden model parts and custom block sounds.
 The Realm runs recipes and scripts.
 
 ## Skins
