@@ -1,9 +1,12 @@
 # JavaRock
 
-[JavaRock 0.5.0-dev.24](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.24)
-lets you join Bedrock 26.70 Realms from Minecraft Java 26.4. The Windows ZIP
-includes all three mods. [Install it in a Fabric 26.4 instance](docs/NATIVE_TESTERS.md).
-Minecraft 26.3 stays on dev.21.
+[JavaRock 0.5.0-dev.25](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.25)
+lets you join Bedrock 26.70 Realms from Minecraft Java 26.4.1. The Windows ZIP
+includes JavaRock, Fabric API 0.170.1+26.4.1 and ViaFabricPlus 5.2.2.
+[Fabric setup and installation](docs/NATIVE_TESTERS.md).
+
+Minecraft 26.4 stays on [dev.24](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.24).
+Minecraft 26.3 stays on [dev.21](https://github.com/AvacadoWizard120/JavaRock-MC-Realms-Crossplay/releases/tag/v0.5.0-dev.21).
 
 The desktop 0.4.6 release and its instructions remain below.
 
